@@ -711,3 +711,5 @@ Congratulations! You have now integrated a web-based point-of-sale with a Clover
 
 ## Sources
 Wooden background image by [Pixeden](https://www.pixeden.com/graphic-web-backgrounds/wood-pattern-background)
+#   R e m o t e P a y C l o u d  
+ 
