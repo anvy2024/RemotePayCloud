@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "webpack & webpack-dev-server --hot --inline"
+    "build": "webpack & webpack-dev-server --hot --inline",    
+  "start": "webpack-dev-server --config webpack.config.js"
   },
   "dependencies": {
     "remote-pay-cloud": "^4.1.2",
